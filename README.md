@@ -30,6 +30,4 @@ Projeto voltado para fins educacionais, com foco no aprendizado de:
 
 ° Integração entre interface e lógica de programação
 
-Este projeto serve como base para futuras melhorias, como persistência de dados em banco de dados (ex: SQLite), validação de campos e aprimoramento da interface.
 
-Se quiser, posso criar também:
